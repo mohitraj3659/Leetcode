@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0412-fizz-buzz](https://github.com/mohitraj3659/Leetcode/tree/master/0412-fizz-buzz) |
 | [0520-detect-capital](https://github.com/mohitraj3659/Leetcode/tree/master/0520-detect-capital) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/mohitraj3659/Leetcode/tree/master/1812-determine-color-of-a-chessboard-square) |
+| [1844-replace-all-digits-with-characters](https://github.com/mohitraj3659/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/mohitraj3659/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/mohitraj3659/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/mohitraj3659/Leetcode/tree/master/2138-divide-a-string-into-groups-of-size-k) |
